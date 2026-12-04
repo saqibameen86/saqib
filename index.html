@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Saqib Ameen Subhan, Database Engineering Leader</title>
-<meta name="description" content="Database engineering leader, 14 years. Engineering Manager, Data &amp; AI at IG Group. MongoDB Community Creator 2024, 1 of 45 globally. Creator of mdbkit.">
+<title>Saqib Ameen Subhan, Engineering Manager, Data Services | Database Architect</title>
+<meta name="description" content="Engineering Manager, Data Services at IG Group. 14 years building high-scale distributed database platforms. MongoDB Community Creator 2024, 1 of 45 globally.">
 
 <!-- Google Analytics --->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-VL38L1473H"></script>
@@ -72,8 +72,8 @@ body::before{content:'';position:fixed;inset:0;background-image:url("data:image/
 .sticky-cta:hover{background:var(--sticky-hover);transform:translateY(-3px)}
 
 /* TERMINAL LAUNCHER */
-.term-launch{position:fixed;bottom:28px;left:28px;z-index:200;background:var(--term-bg);backdrop-filter:blur(12px);box-shadow:0 8px 32px rgba(0,0,0,0.35);border:1px solid var(--border2);color:var(--amber);padding:11px 16px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:1px;cursor:pointer;transition:all 0.2s;animation:fadeInUp 0.6s 2.2s ease both}
-.term-launch:hover{border-color:var(--amber);background:var(--surface)}
+.term-launch{position:fixed;bottom:28px;left:28px;z-index:200;background:var(--term-bg);border:1px solid var(--border2);color:var(--amber);padding:11px 16px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:1px;cursor:pointer;transition:all 0.2s;animation:fadeInUp 0.6s 2.2s ease both;backdrop-filter:blur(12px);box-shadow:0 4px 24px rgba(0,0,0,0.4)}
+.term-launch:hover{border-color:var(--amber);background:var(--amber-glow)}
 
 /* TERMINAL PANEL */
 .terminal{position:fixed;bottom:80px;left:28px;width:min(560px,calc(100vw - 40px));max-height:60vh;background:var(--term-bg);border:1px solid var(--border2);z-index:250;display:none;flex-direction:column;box-shadow:0 24px 80px rgba(0,0,0,0.5);backdrop-filter:blur(12px)}
@@ -95,7 +95,7 @@ body::before{content:'';position:fixed;inset:0;background-image:url("data:image/
 /* NAV */
 nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 60px;display:flex;justify-content:space-between;align-items:center;backdrop-filter:blur(20px);background:var(--nav-bg);border-bottom:1px solid var(--border)}
 .nav-logo{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:600;color:var(--amber);letter-spacing:0.5px;text-decoration:none;white-space:nowrap}
-.nav-links{display:flex;gap:24px;list-style:none;align-items:center}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
 .nav-links a{color:var(--text2);text-decoration:none;font-size:10px;font-weight:400;letter-spacing:1.5px;text-transform:uppercase;transition:color 0.2s;position:relative}
 .nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:1px;background:var(--amber);transition:width 0.3s}
 .nav-links a:hover{color:var(--amber)}
@@ -113,18 +113,18 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 60px;display:fl
 .nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
 /* MOBILE DRAWER */
-.nav-drawer{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--drawer-bg);z-index:105;flex-direction:column;align-items:center;justify-content:center;gap:24px;opacity:0;pointer-events:none;transition:opacity 0.3s;overflow-y:auto;padding:80px 20px 40px}
+.nav-drawer{display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:var(--drawer-bg);z-index:105;flex-direction:column;align-items:center;justify-content:center;gap:28px;opacity:0;pointer-events:none;transition:opacity 0.3s}
 .nav-drawer.open{opacity:1;pointer-events:auto}
 .nav-drawer a{color:var(--text2);text-decoration:none;font-size:13px;letter-spacing:2px;text-transform:uppercase;transition:color 0.2s;padding:6px 0}
 .nav-drawer a:hover{color:var(--amber)}
 .nav-drawer .drawer-cta{background:var(--amber);color:var(--bg)!important;padding:12px 32px;margin-top:8px}
 
 /* ── HERO ── */
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:140px 60px 96px;position:relative;overflow:hidden}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:140px 60px 0;position:relative;overflow:hidden}
 .hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);background-size:60px 60px;mask-image:radial-gradient(ellipse 80% 80% at 50% 40%,black,transparent)}
 .hero-glow{position:absolute;width:700px;height:700px;background:radial-gradient(circle,var(--glow) 0%,transparent 70%);top:40%;left:35%;transform:translate(-50%,-50%);pointer-events:none}
 .hero-inner{position:relative;z-index:2;max-width:1200px}
-.hero-eyebrow{display:flex;align-items:center;gap:14px;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--text3);margin-bottom:36px;animation:fadeInUp 0.6s ease both;flex-wrap:wrap}
+.hero-eyebrow{display:flex;align-items:center;gap:14px;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--text3);margin-bottom:36px;animation:fadeInUp 0.6s ease both}
 .hero-eyebrow::before{content:'';width:40px;height:1px;background:var(--amber)}
 .hero-eyebrow em{color:var(--amber);font-style:normal}
 h1{font-family:'Cormorant Garamond',serif;font-weight:300;line-height:0.92;letter-spacing:-2px;font-size:clamp(64px,11vw,150px);animation:fadeInUp 0.6s 0.1s ease both}
@@ -137,7 +137,7 @@ h1 em{color:var(--amber);font-style:italic;font-weight:400}
 .hero-query .q-result.show{opacity:1}
 .q-caret{display:inline-block;width:7px;height:14px;background:var(--amber);vertical-align:-2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.hero-sub{margin-top:36px;max-width:560px;font-size:13px;line-height:1.85;color:var(--text2);font-weight:300;animation:fadeInUp 0.6s 0.4s ease both}
+.hero-sub{margin-top:36px;max-width:520px;font-size:13px;line-height:1.85;color:var(--text2);font-weight:300;animation:fadeInUp 0.6s 0.4s ease both}
 .hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:44px;animation:fadeInUp 0.6s 0.5s ease both}
 .btn-primary{background:var(--amber);color:var(--bg);padding:14px 32px;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;border:none;cursor:pointer;transition:all 0.2s;display:inline-block}
 .btn-primary:hover{background:var(--amber2);transform:translateY(-2px)}
@@ -174,24 +174,8 @@ h2 em{color:var(--amber);font-style:italic}
 .ledger-body p{font-size:13px;line-height:1.8;color:var(--text2);font-weight:300;max-width:640px}
 .ledger-body p strong{color:var(--amber2);font-weight:500}
 
-/* ── MDBKIT (flagship) ── */
-#mdbkit{background:var(--bg)}
-.mk-top{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-bottom:64px}
-.mk-lede{font-size:14px;color:var(--text2);line-height:1.9;font-weight:300}
-.mk-lede strong{color:var(--amber2);font-weight:500}
-.mk-lede p{margin-bottom:20px}
-.mk-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.mk-badge{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--amber);border:1px solid var(--border2);padding:5px 11px;white-space:nowrap}
-.mk-code{background:var(--term-bg);border:1px solid var(--border2);padding:24px 22px;font-size:12px;line-height:2;overflow-x:auto;white-space:pre;color:var(--text)}
-.mk-code .mk-p{color:var(--amber)}
-.mk-code .mk-c{color:var(--text3)}
-.mk-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
-.mk-actions .btn-outline,.mk-actions .btn-primary{padding:12px 26px}
-.mk-cmd{display:block;font-family:'JetBrains Mono',monospace;font-size:11.5px;line-height:2.1;letter-spacing:0;text-transform:none;color:var(--amber);margin-top:14px;white-space:pre-wrap;word-break:break-word}
-.mk-cmd b{color:var(--text3);font-weight:400}
-
 /* ── AI & AGENTS ── */
-#ai{background:var(--bg2)}
+#ai{background:var(--bg)}
 .ai-intro{font-size:14px;color:var(--text2);line-height:1.85;font-weight:300;max-width:660px;margin-bottom:64px}
 .ai-row{display:grid;grid-template-columns:120px 320px 1fr;gap:40px;padding:40px 0;border-top:1px solid var(--border);align-items:start;opacity:0;transform:translateY(24px)}
 .ai-row.visible{opacity:1;transform:translateY(0)}
@@ -209,7 +193,7 @@ h2 em{color:var(--amber);font-style:italic}
 .ai-quote-note{margin-top:20px;font-size:11px;color:var(--text3);letter-spacing:0.5px}
 
 /* ── ABOUT ── */
-#about{background:var(--bg)}
+#about{background:var(--bg2)}
 .about-grid{display:grid;grid-template-columns:280px 1fr;gap:72px;align-items:start}
 .about-photo{width:100%;aspect-ratio:4/5;background:var(--surface);border:1px solid var(--border);overflow:hidden;position:relative}
 .about-photo::after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 0 1px var(--amber-dim)}
@@ -230,7 +214,7 @@ h2 em{color:var(--amber);font-style:italic}
 .cred-org{color:var(--text3);font-size:10px;letter-spacing:1px;text-transform:uppercase;text-align:right}
 
 /* ── EXPERTISE INDEX ── */
-#expertise{background:var(--bg2)}
+#expertise{background:var(--bg)}
 .xp-index{border-top:1px solid var(--border)}
 .xp-row{display:grid;grid-template-columns:280px 1fr;gap:48px;padding:36px 0;border-bottom:1px solid var(--border);align-items:baseline;opacity:0;transform:translateY(20px);transition:background 0.3s}
 .xp-row.visible{opacity:1;transform:translateY(0)}
@@ -240,10 +224,10 @@ h2 em{color:var(--amber);font-style:italic}
 .xp-list{font-size:12px;line-height:2.1;color:var(--text2);font-weight:300;min-width:0}
 .xp-list b{color:var(--text);font-weight:500}
 .xp-sep{color:var(--amber);padding:0 10px;display:inline-block}
-.xp-row>*,.ledger-row>*,.ai-row>*,.log-item>*,.about-grid>*,.mk-top>*{min-width:0}
+.xp-row>*,.ledger-row>*,.ai-row>*,.log-item>*,.about-grid>*{min-width:0}
 
 /* ── JOURNEY ── */
-#experience{background:var(--bg)}
+#experience{background:var(--bg2)}
 .log{border-top:1px solid var(--border)}
 .log-item{display:grid;grid-template-columns:220px 1fr;gap:48px;padding:52px 0;border-bottom:1px solid var(--border);opacity:0;transform:translateY(24px)}
 .log-item.visible{opacity:1;transform:translateY(0)}
@@ -257,7 +241,7 @@ h2 em{color:var(--amber);font-style:italic}
 .log-points li strong{color:var(--amber2);font-weight:500}
 
 /* ── RECOGNITION ── */
-#recognition{background:var(--bg2)}
+#recognition{background:var(--bg)}
 .forty-five{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center;padding:56px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin-bottom:64px}
 .ff-num{font-family:'Cormorant Garamond',serif;font-size:clamp(120px,18vw,240px);font-weight:600;color:var(--amber);line-height:0.85;letter-spacing:-6px}
 .ff-body .ff-label{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--text3);margin-bottom:16px}
@@ -271,9 +255,9 @@ h2 em{color:var(--amber);font-style:italic}
 .award-org{color:var(--text2);font-size:11px;letter-spacing:0.5px}
 .award-year{color:var(--text3);font-size:10px;letter-spacing:2px;text-align:right}
 
-/* ── SPEAKING & WRITING ── */
-#community{background:var(--bg)}
-.talks{border-top:1px solid var(--border);margin-bottom:64px}
+/* ── SPEAKING ── */
+#community{background:var(--bg2)}
+.talks{border-top:1px solid var(--border)}
 .talk-row{display:grid;grid-template-columns:170px 1fr auto;gap:32px;padding:24px 0;border-bottom:1px solid var(--border);align-items:baseline;text-decoration:none;transition:padding 0.2s;opacity:0;transform:translateY(16px)}
 .talk-row.visible{opacity:1;transform:translateY(0)}
 .talk-row:hover{padding-left:10px}
@@ -281,12 +265,9 @@ h2 em{color:var(--amber);font-style:italic}
 .talk-title{font-size:13px;color:var(--text);line-height:1.6;font-weight:300}
 .talk-arrow{font-size:11px;color:var(--text3);letter-spacing:1px;transition:color 0.2s}
 .talk-row:hover .talk-arrow{color:var(--amber)}
-.sub-head{font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3.4vw,40px);font-weight:300;line-height:1.15;margin-bottom:14px}
-.sub-head em{color:var(--amber);font-style:italic}
-.sub-note{font-size:12.5px;color:var(--text2);line-height:1.85;font-weight:300;max-width:640px;margin-bottom:34px}
 
 /* ── CONTACT ── */
-#contact{background:var(--bg2);border-top:1px solid var(--border)}
+#contact{background:var(--bg);border-top:1px solid var(--border)}
 .contact-big{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,7vw,96px);font-weight:300;line-height:1.02;letter-spacing:-1px;margin-bottom:48px}
 .contact-big em{color:var(--amber);font-style:italic}
 .contact-mail{display:inline-block;font-size:clamp(15px,2.4vw,24px);color:var(--amber);text-decoration:none;border-bottom:1px solid var(--amber-dim);padding-bottom:8px;margin-bottom:48px;transition:border-color 0.2s;word-break:break-all}
@@ -294,8 +275,6 @@ h2 em{color:var(--amber);font-style:italic}
 .contact-actions{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:28px}
 .contact-note{font-size:11px;color:var(--text3);letter-spacing:1px;line-height:2}
 .contact-note em{color:var(--amber);font-style:normal}
-.contact-note a{color:var(--text3);text-decoration:underline;text-underline-offset:3px}
-.contact-note a:hover{color:var(--amber)}
 
 footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
 .footer-name{font-family:'Cormorant Garamond',serif;font-size:16px;color:var(--amber)}
@@ -309,11 +288,9 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
 /* ── TABLET ── */
 @media(max-width:1024px){
   nav{padding:20px 32px}
-  .nav-links{gap:18px}
   section{padding:88px 40px}
-  .hero{padding:130px 40px 88px}
+  .hero{padding:130px 40px 0}
   .ledger-row{grid-template-columns:200px 1fr;gap:32px}
-  .mk-top{grid-template-columns:1fr;gap:40px}
   .ai-row{grid-template-columns:80px 240px 1fr;gap:28px}
   .about-grid{grid-template-columns:220px 1fr;gap:44px}
   .log-item{grid-template-columns:160px 1fr;gap:32px}
@@ -330,7 +307,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
   .nav-hamburger{display:flex}
   .nav-drawer{display:flex}
   section{padding:64px 20px}
-  .hero{min-height:100svh;padding:100px 20px 80px}
+  .hero{min-height:100svh;padding:100px 20px 0}
   .hero-grid{display:none}
   h1{letter-spacing:-1px}
   .hero-query{font-size:11px}
@@ -341,10 +318,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
   h2{margin-bottom:36px}
   .ghost-num{font-size:120px;top:30px;right:16px}
   .ledger-row{grid-template-columns:1fr;gap:16px;padding:32px 0}
-  .mk-top{grid-template-columns:1fr;gap:32px;margin-bottom:44px}
-  .mk-code{padding:18px 14px;font-size:10.5px;line-height:1.9}
-  .mk-actions{flex-direction:column}
-  .mk-actions .btn-primary,.mk-actions .btn-outline{width:100%;text-align:center}
   .ai-row{grid-template-columns:1fr;gap:14px;padding:32px 0}
   .ai-id::after{display:none}
   .ai-name{font-size:28px}
@@ -358,7 +331,6 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
   .award-row{grid-template-columns:1fr;gap:6px;padding:18px 0}
   .award-year{text-align:left}
   .talk-row{grid-template-columns:1fr;gap:8px;padding:18px 0}
-  .talks{margin-bottom:48px}
   .contact-actions{flex-direction:column}
   .contact-actions .btn-primary,.contact-actions .btn-outline{width:100%;text-align:center}
   footer{flex-direction:column;text-align:center;padding:24px 20px}
@@ -370,11 +342,10 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
 /* ── SMALL PHONES ── */
 @media(max-width:390px){
   section{padding:52px 16px}
-  .hero{padding:90px 16px 76px}
+  .hero{padding:90px 16px 0}
   .ledger-num{font-size:52px}
   .ai-quote{padding:24px 18px}
   .ff-num{letter-spacing:-3px}
-  .mk-code{font-size:9.5px;padding:16px 12px}
 }
 </style>
 </head>
@@ -390,11 +361,11 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
 <!-- TERMINAL -->
 <div class="terminal" id="terminal" role="dialog" aria-label="Interactive terminal">
   <div class="term-head">
-    <span class="term-title">saqib@db : interactive</span>
+    <span class="term-title">saqib@db: interactive</span>
     <button class="term-close" id="termClose" aria-label="Close terminal">×</button>
   </div>
   <div class="term-body" id="termBody">
-    <div class="t-line">Welcome. This is a real terminal, sort of.</div>
+    <div class="t-line">Welcome. This is a real terminal, of sorts.</div>
     <div class="t-line">Type <span class="t-accent">help</span> to see available commands.</div>
   </div>
   <div class="term-input-row">
@@ -407,11 +378,11 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
   <a href="#home" class="nav-logo">Saqib Ameen Subhan</a>
   <ul class="nav-links">
     <li><a href="#achievements">Impact</a></li>
-    <li><a href="#mdbkit">mdbkit</a></li>
     <li><a href="#ai">AI &amp; Agents</a></li>
     <li><a href="#about">About</a></li>
+    <li><a href="#expertise">Expertise</a></li>
     <li><a href="#experience">Journey</a></li>
-    <li><a href="#community">Writing</a></li>
+    <li><a href="#recognition">Recognition</a></li>
     <li><a href="#contact" class="nav-cta">Get In Touch</a></li>
   </ul>
   <div class="nav-right">
@@ -423,13 +394,12 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
 <!-- MOBILE NAV DRAWER -->
 <div class="nav-drawer" id="navDrawer">
   <a href="#achievements" class="drawer-link">Impact</a>
-  <a href="#mdbkit" class="drawer-link">mdbkit</a>
   <a href="#ai" class="drawer-link">AI &amp; Agents</a>
   <a href="#about" class="drawer-link">About</a>
   <a href="#expertise" class="drawer-link">Expertise</a>
   <a href="#experience" class="drawer-link">Journey</a>
   <a href="#recognition" class="drawer-link">Recognition</a>
-  <a href="#community" class="drawer-link">Speaking &amp; Writing</a>
+  <a href="#community" class="drawer-link">Speaking</a>
   <a href="#contact" class="drawer-cta">Get In Touch</a>
 </div>
 
@@ -438,7 +408,7 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
   <div class="hero-grid"></div>
   <div class="hero-glow"></div>
   <div class="hero-inner">
-    <div class="hero-eyebrow">Database Engineering Leader · <em>MongoDB Community Creator, 1 of 45 globally</em> · Creator of mdbkit</div>
+    <div class="hero-eyebrow">Engineering Manager, Data Services · IG Group · <em>MongoDB Community Creator, 1 of 45 globally</em></div>
     <h1>
       <span class="h1-line">Saqib</span>
       <span class="h1-line"><em>Ameen</em> Subhan</span>
@@ -447,16 +417,16 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
       <span class="q-line"><span class="q-prompt">&gt;</span> <span id="typedQuery"></span><span class="q-caret" id="qCaret"></span></span>
       <span class="q-result" id="qResult">→ 1 row returned · 0.003s</span>
     </div>
-    <p class="hero-sub">Fourteen years building the data foundations high-scale systems depend on. I architect distributed database platforms, eliminate operational toil through automation, and turn hard technical problems into measurable business outcomes.</p>
+    <p class="hero-sub">14 years building the data foundations high-scale systems depend on. Database Architect turned Engineering Manager, leading data platform teams across Oracle, PostgreSQL, MongoDB, and cloud-native infrastructure at financial-services scale.</p>
     <div class="hero-actions">
-      <a href="#mdbkit" class="btn-primary" onclick="gtag('event','hero_cta',{'event_label':'mdbkit'})">See mdbkit</a>
-      <a href="https://dev.to/saqibameen86" target="_blank" rel="noopener" class="btn-outline" onclick="gtag('event','writing_click',{'event_label':'Hero devto'})">Read the Writing</a>
+      <a href="https://calendly.com/saqib-ameen86/30min" target="_blank" rel="noopener" class="btn-primary" onclick="gtag('event','hero_cta',{'event_label':'Book Call'})">Book a 30-Min Call</a>
+      <a href="https://drive.google.com/file/d/16cGZIILKDws0Lm30WkVN6rVaKi7t16fk/view?usp=sharing" target="_blank" rel="noopener" class="btn-outline" onclick="gtag('event','resume_dl',{'event_label':'Resume Hero'})">Download Resume</a>
     </div>
   </div>
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <span>MongoDB</span><span>Cassandra</span><span>Oracle</span><span>PostgreSQL / Patroni</span><span>ClickHouse</span><span>Aurora</span><span>Redis</span><span>Kafka</span><span>Vector Search</span><span>Python</span><span>mdbkit</span><span>AI Agents</span>
-      <span>MongoDB</span><span>Cassandra</span><span>Oracle</span><span>PostgreSQL / Patroni</span><span>ClickHouse</span><span>Aurora</span><span>Redis</span><span>Kafka</span><span>Vector Search</span><span>Python</span><span>mdbkit</span><span>AI Agents</span>
+      <span>MongoDB</span><span>Cassandra</span><span>PostgreSQL / Patroni</span><span>Oracle</span><span>ClickHouse</span><span>Aurora</span><span>Redis</span><span>Kafka</span><span>Vector Search</span><span>Python</span><span>Terraform</span><span>AI Agents</span>
+      <span>MongoDB</span><span>Cassandra</span><span>PostgreSQL / Patroni</span><span>Oracle</span><span>ClickHouse</span><span>Aurora</span><span>Redis</span><span>Kafka</span><span>Vector Search</span><span>Python</span><span>Terraform</span><span>AI Agents</span>
     </div>
   </div>
 </section>
@@ -477,11 +447,11 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
     </div>
     <div class="ledger-row">
       <div class="ledger-num"><span data-target="12">0</span><small>min</small></div>
-      <div class="ledger-body"><h3>Autoscaling Pipeline</h3><p>End-to-end automated database scaling: CloudWatch → SNS → SQS → rolling node upgrades with health-check validation at every step. <strong>Zero application impact.</strong> The on-call engineer became a notifier, not an actor.</p></div>
+      <div class="ledger-body"><h3>Autoscaling Pipeline</h3><p>End-to-end automated database scaling: CloudWatch to SNS to SQS to rolling node upgrades with health-check validation at every step. <strong>Zero application impact.</strong> The on-call engineer became a notifier, not an actor.</p></div>
     </div>
     <div class="ledger-row">
       <div class="ledger-num"><span data-target="1000">0</span><small>+</small></div>
-      <div class="ledger-body"><h3>Nodes Managed at Visa</h3><p>Subject-matter expert for <strong>1,000+ node Cassandra and MongoDB environments</strong> across multi-data-centre, multi-region private cloud, at global financial transaction scale.</p></div>
+      <div class="ledger-body"><h3>Nodes Managed at Visa</h3><p>Subject-matter expert for <strong>1,000+ node Cassandra and MongoDB environments</strong> across multi-data-centre, multi-region private cloud at global financial transaction scale.</p></div>
     </div>
     <div class="ledger-row">
       <div class="ledger-num" style="font-size:clamp(34px,4vw,56px);padding-top:14px">Self-Serve</div>
@@ -494,153 +464,82 @@ footer{background:var(--bg);border-top:1px solid var(--border);padding:32px 60px
   </div>
 </section>
 
-<!-- 02 MDBKIT -->
-<section id="mdbkit">
-  <div class="ghost-num" aria-hidden="true">02</div>
-  <div class="sec-head"><span class="sec-index">02</span><span class="sec-label">Open Source</span><span class="sec-rule"></span></div>
-  <h2><em>mdbkit</em>, the tool I got<br>annoyed enough to build</h2>
-  <div class="mk-top">
-    <div class="mk-lede">
-      <p>mtools was brilliant, and its log tools never learned to read the JSON log format MongoDB introduced in 4.4. So I created the replacement.</p>
-      <p><strong>mdbkit is an offline toolkit for MongoDB structured logs</strong>: slow-query analysis, deterministic index advice, incident triage and FTDC decoding, from the terminal, for MongoDB 4.4 through 8.0.</p>
-      <p>The part I care most about: <strong>it never connects to your database.</strong> No driver, no URI, no network code anywhere in it. Zero runtime dependencies, nothing in the supply chain but the Python standard library. It reads files, it is strictly read-only, and where an action would help it prints the command for you to review and run yourself. The README shows you how to verify all of that in a minute with <em>grep</em> and <em>strace</em>.</p>
-      <p>And when it recommends an index, that advice is <strong>rules, not AI.</strong> The same log always produces the same recommendation, with the evidence it reasoned from, a confidence level, and how to validate it. It says <em>candidate</em>, never <em>command</em>, and it will never tell you to drop an index.</p>
-      <div class="mk-badges">
-        <span class="mk-badge">PyPI</span>
-        <span class="mk-badge">MIT Licensed</span>
-        <span class="mk-badge">Zero Dependencies</span>
-        <span class="mk-badge">Offline by Design</span>
-        <span class="mk-badge">MongoDB 4.4 to 8.0</span>
-        <span class="mk-badge">Python 3.8+</span>
-      </div>
-    </div>
-    <div>
-      <div class="mk-code"><span class="mk-c"># try it in sixty seconds, without touching a cluster</span>
-<span class="mk-p">$</span> pip install mdbkit
-<span class="mk-p">$</span> mdbkit demo -o demo.log
-<span class="mk-p">$</span> mdbkit queries demo.log
-
-namespace    op         count  cumMs  scan     plan
-shop.events  aggregate  29     3.2m   98889:1  COLLSCAN+SORT
-shop.orders  find       48     1.4m   2976:1   COLLSCAN+SORT
-shop.users   find       31     3.7s   1:1      IXSCAN{email}
-
-<span class="mk-c"># two of those need an index. one is already fine.</span>
-<span class="mk-c"># that distinction is the whole point.</span></div>
-      <div class="mk-actions">
-        <a href="https://github.com/saqibameen86/mdbkit" target="_blank" rel="noopener" class="btn-primary" onclick="gtag('event','mdbkit_click',{'event_label':'GitHub'})">GitHub</a>
-        <a href="https://pypi.org/project/mdbkit/" target="_blank" rel="noopener" class="btn-outline" onclick="gtag('event','mdbkit_click',{'event_label':'PyPI'})">PyPI</a>
-      </div>
-    </div>
-  </div>
-  <div class="xp-index">
-    <div class="xp-row">
-      <div class="xp-cat">Why is it slow?<span class="mk-cmd"><b>$</b> mdbkit queries mongod.log --sort scanRatio
-<b>$</b> mdbkit advise mongod.log --indexes indexes.json</span></div>
-      <div class="xp-list">Slow queries grouped by <b>query shape</b>, ranked by total time and examined-to-returned ratio<span class="xp-sep">/</span>deterministic <b>ESR index candidates</b> with evidence, confidence and a validation step</div>
-    </div>
-    <div class="xp-row">
-      <div class="xp-cat">What happened at 3am?<span class="mk-cmd"><b>$</b> mdbkit triage mongod.log --oslog /var/log/syslog
-<b>$</b> mdbkit triage mongod.log --report incident.html</span></div>
-      <div class="xp-list">Elections, connection storms, index builds, error clusters and slow-query peaks in one screen<span class="xp-sep">/</span>correlates the <b>OOM kill in the system log</b> with the restart mongod could never record itself</div>
-    </div>
-    <div class="xp-row">
-      <div class="xp-cat">Did my change help?<span class="mk-cmd"><b>$</b> mdbkit compare before.log --after after.log
-<b>$</b> mdbkit explain explain.json</span></div>
-      <div class="xp-list">Diffs query shapes between two logs: <b>improved, regressed, new, gone</b><span class="xp-sep">/</span>reads a saved <b>executionStats</b> plan and does the examined-versus-returned maths for you</div>
-    </div>
-    <div class="xp-row">
-      <div class="xp-cat">What do the metrics say?<span class="mk-cmd"><b>$</b> mdbkit ftdc summary diagnostic.data --last 4h
-<b>$</b> mdbkit serverstatus before.json --after after.json</span></div>
-      <div class="xp-list">Decodes <b>diagnostic.data</b> offline: CPU, cache, queues, tickets, connections, with no agent installed<span class="xp-sep">/</span>digests serverStatus down to the handful of fields that explain a struggling server</div>
-    </div>
-    <div class="xp-row">
-      <div class="xp-cat">Run it anywhere<span class="mk-cmd"><b>$</b> mdbkit demo --scenario incident -o demo.log
-<b>$</b> mdbkit lab start &amp;&amp; mdbkit lab seed
-<b>$</b> mdbkit triage mongod.log --only CRIT,WARN --exit-code</span></div>
-      <div class="xp-list">Deterministic <b>synthetic incident logs</b> for evaluation and demos<span class="xp-sep">/</span>a disposable local replica set for before-and-after experiments<span class="xp-sep">/</span><b>exit codes</b> that make it a cron job, and self-contained HTML reports that open air-gapped</div>
-    </div>
-  </div>
-</section>
-
-<!-- 03 AI & AGENTS -->
+<!-- 02 AI & AGENTS -->
 <section id="ai">
-  <div class="ghost-num" aria-hidden="true">03</div>
-  <div class="sec-head"><span class="sec-index">03</span><span class="sec-label">AI &amp; Agents</span><span class="sec-rule"></span></div>
-  <h2>I don't just use AI.<br>I <em>build</em> with it</h2>
-  <p class="ai-intro">Fourteen years of database engineering taught me how systems behave under real load. I apply the same rigour to AI, building agents that solve my own problems, and bringing AI-native workflows into how I engineer, architect, and operate data platforms.</p>
+  <div class="ghost-num" aria-hidden="true">02</div>
+  <div class="sec-head"><span class="sec-index">02</span><span class="sec-label">AI &amp; Agents</span><span class="sec-rule"></span></div>
+  <h2>I don't just use AI.<br>I <em>build</em> with it.</h2>
+  <p class="ai-intro">Fourteen years of database engineering taught me how systems behave under real load. I apply that same rigour to AI: building agents that solve real problems, and bringing AI-native workflows into how I engineer, architect, and operate data platforms.</p>
 
   <div class="ai-row">
     <div class="ai-id">001</div>
-    <div class="ai-name">Vector Search at Scale<span class="ai-status">● Production Architecture</span></div>
-    <div class="ai-desc">Shipped <strong>MongoDB Atlas Vector Search to production</strong> at Contentstack for an AI-driven content generation feature, evaluating Pinecone and Milvus before choosing Atlas for retrieval performance and data co-location. Real RAG architecture serving real users, not a demo.</div>
+    <div class="ai-name">Health Agent<span class="ai-status">● Personal Agent · Production</span></div>
+    <div class="ai-desc">A personal health agent that reasons over years of my own medical history and gives real-time dietary guidance: send it a photo of a meal, get an instant call on whether it fits my profile. <strong>Deliberately self-hosted on my own infrastructure</strong>, keeping sensitive data under my own control rather than handing it to a third party.</div>
   </div>
   <div class="ai-row">
     <div class="ai-id">002</div>
-    <div class="ai-name">Self-Hosted Agent Infrastructure<span class="ai-status">● Autonomous · Running</span></div>
-    <div class="ai-desc">Agents running on my own VPS, model-routed and scheduled, doing continuous research and synthesis work that would otherwise be a daily manual grind. Built end to end: <strong>provisioning, model routing, cost control, and failure handling</strong>, because an agent that cannot recover from a bad response is a demo, not a system.</div>
+    <div class="ai-name">Hermes<span class="ai-status">● Autonomous Agent · Research Tool</span></div>
+    <div class="ai-desc">An autonomous agent running on my own VPS that monitors industry sources, scores signals against defined criteria, and surfaces only the high-value matches. Built to <strong>eliminate manual monitoring grind</strong> across a dozen sources. The same pattern I apply to any recurring information problem: automate the scan, review only what matters.</div>
   </div>
   <div class="ai-row">
     <div class="ai-id">003</div>
-    <div class="ai-name">Health Agent<span class="ai-status">● Personal Agent · Production</span></div>
-    <div class="ai-desc">A personal health agent that reasons over years of my own medical history and gives real-time dietary guidance. Send it a photo of a meal, get an instant call on whether it fits my profile. <strong>Deliberately self-hosted on my own infrastructure</strong>, keeping sensitive data under my own control rather than handing it to a third party.</div>
+    <div class="ai-name">Vector Search at Scale<span class="ai-status">● Production Architecture</span></div>
+    <div class="ai-desc">Shipped <strong>MongoDB Atlas Vector Search to production</strong> at Contentstack for an AI-driven content generation feature: evaluated Pinecone and Milvus, chose Atlas for retrieval performance and data co-location. Real RAG architecture serving real users, not a demo.</div>
   </div>
 
   <div class="ai-quote">
-    <div class="ai-quote-label">The Argument</div>
-    <p>Your AI is describing a MongoDB that no longer exists. It is not lying to you. It is describing roughly 4.2, because that is where the internet's supply of MongoDB blog posts is centred. <strong>Learn to read the plan, and the model stops being a confident guesser and becomes a very fast reader</strong>, which is what it is actually good at.</p>
-    <div class="ai-quote-note">From the Dubai MongoDB User Group talk, August 2026. Cardinality, write mix, and what is in your plan cache right now are three things a model can never know from your query text, and all three are printed, for free, in the output of one command.</div>
+    <div class="ai-quote-label">How I Build</div>
+    <p>I work adversarially across models: figure something out with one agent, then stress-test the hypothesis against the others. I pit <strong>Claude, Codex, and Gemini</strong> against each other until the sharpest solution wins.</p>
+    <div class="ai-quote-note">AI is a high-leverage tool, not a replacement for judgement. The architecture decisions still have to be right.</div>
   </div>
 </section>
 
-<!-- 04 ABOUT -->
+<!-- 03 ABOUT -->
 <section id="about">
-  <div class="ghost-num" aria-hidden="true">04</div>
-  <div class="sec-head"><span class="sec-index">04</span><span class="sec-label">whoami</span><span class="sec-rule"></span></div>
+  <div class="ghost-num" aria-hidden="true">03</div>
+  <div class="sec-head"><span class="sec-index">03</span><span class="sec-label">The Person</span><span class="sec-rule"></span></div>
   <div class="about-grid">
     <div>
       <div class="about-photo">
         <img src="https://raw.githubusercontent.com/saqibameen86/saqib/main/Saqib%20Resume%20DP.jpg" alt="Saqib Ameen Subhan" onerror="this.parentElement.innerHTML='<div class=\'photo-placeholder\'><span style=\'font-size:40px\'>👤</span></div>'">
       </div>
-      <div class="about-loc">Based in <em>Bengaluru, India</em><br>Previously Abu Dhabi &amp; Singapore</div>
+      <div class="about-loc">Based in <em>Bangalore, India</em><br>Relocated from Abu Dhabi</div>
     </div>
     <div>
-      <p class="about-lede">Built on <em>depth</em>, not just breadth. Fourteen years at the intersection where databases meet business outcomes.</p>
+      <p class="about-lede">Built on <em>depth</em>, not just breadth: fourteen years at the intersection where databases meet business outcomes.</p>
       <div class="about-text">
-        <p>From classified government networks in Abu Dhabi to FinTech platforms processing millions of transactions, from 1,000-node Cassandra clusters at Visa to 65-cluster migrations at high-growth SaaS, I have operated in environments where <strong>database failures are not an option.</strong> Today I lead data services engineering at IG Group, a global FinTech with a fifty-year history and operations across eighteen countries.</p>
-        <p>My approach is simple: <strong>understand the business problem first,</strong> then select the right technology. I have worked across MongoDB, Cassandra, Oracle, PostgreSQL, ClickHouse, Aurora, MySQL, Redis, Neo4j, and SQL Server, self-managed and cloud-native. Each has its place. The skill is knowing which place.</p>
-        <p>I also <strong>own the cost and vendor decisions</strong> that come with the platform. I have run multi-year TCO analyses: negotiating tooling contracts, weighing managed services against self-managed infrastructure, and making the call that saved real money without compromising reliability. Platform ownership is as much a commercial discipline as a technical one.</p>
-        <p>And I write and ship in the open. <strong>mdbkit</strong> is on PyPI under MIT, <strong>Tales from Production</strong> runs on dev.to, and I co-lead Namma MUG in Bengaluru after founding the MongoDB Abu Dhabi User Group. None of it depends on where I work.</p>
-        <p class="about-sectors"><b>Across sectors:</b> FinTech · SaaS · Banking · Trading · Gaming · Government · Social Media · Payments</p>
+        <p>From classified government networks in Abu Dhabi to FinTech platforms processing millions of transactions, from 1,000-node Cassandra clusters at Visa to 65-cluster migrations at high-growth SaaS. I have operated in environments where <strong>database failures are not an option.</strong></p>
+        <p>My approach is simple: <strong>understand the business problem first,</strong> then select the right technology. I have worked across MongoDB, Cassandra, PostgreSQL, ClickHouse, Aurora, MySQL, Redis, Neo4j, DynamoDB, Oracle, and SQL Server, self-managed and cloud-native. Each has its place. The skill is knowing which place.</p>
+        <p>I also <strong>own the cost and vendor decisions</strong> that come with the platform. I have run multi-year TCO analyses, negotiating tooling contracts, weighing managed services against self-managed infrastructure, and making the call that saved real money without compromising reliability. Platform ownership is as much a commercial discipline as a technical one.</p>
+        <p class="about-sectors"><b>Across sectors:</b> Financial Services · SaaS · FinTech · Banking · Gaming · Government · Social Media · Payments · Communications</p>
       </div>
       <div class="credentials">
         <div class="cred-row"><span class="cred-name">MongoDB Community Creator 2024, 1 of 45 globally</span><span class="cred-org">MongoDB Inc</span></div>
-        <div class="cred-row"><span class="cred-name">Creator of mdbkit, open-source MongoDB log toolkit</span><span class="cred-org">MIT · PyPI</span></div>
         <div class="cred-row"><span class="cred-name">MongoDB Certified DBA v4.2</span><span class="cred-org">MongoDB Inc</span></div>
         <div class="cred-row"><span class="cred-name">MongoDB Certified Atlas Administrator</span><span class="cred-org">MongoDB Inc</span></div>
         <div class="cred-row"><span class="cred-name">MongoDB Certified Associate Data Modeler</span><span class="cred-org">MongoDB Inc</span></div>
         <div class="cred-row"><span class="cred-name">Apache Cassandra 3.x Administrator Associate</span><span class="cred-org">DataStax</span></div>
         <div class="cred-row"><span class="cred-name">LinkedIn Top Database Voice</span><span class="cred-org">LinkedIn</span></div>
-        <div class="cred-row"><span class="cred-name">Co-Leader, Namma MUG (MongoDB User Group), Bengaluru</span><span class="cred-org">Community</span></div>
         <div class="cred-row"><span class="cred-name">Founding Leader, MongoDB Abu Dhabi User Group</span><span class="cred-org">Community</span></div>
+        <div class="cred-row"><span class="cred-name">Co-leader, Namma Bengaluru MongoDB User Group</span><span class="cred-org">Community</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 05 EXPERTISE -->
+<!-- 04 EXPERTISE -->
 <section id="expertise">
-  <div class="ghost-num" aria-hidden="true">05</div>
-  <div class="sec-head"><span class="sec-index">05</span><span class="sec-label">Technical Depth</span><span class="sec-rule"></span></div>
+  <div class="ghost-num" aria-hidden="true">04</div>
+  <div class="sec-head"><span class="sec-index">04</span><span class="sec-label">Technical Depth</span><span class="sec-rule"></span></div>
   <h2>What I <em>build</em> and operate</h2>
   <div class="xp-index">
     <div class="xp-row">
       <div class="xp-cat">Distributed Data Systems<small>Core Databases</small></div>
-      <div class="xp-list"><b>MongoDB Atlas</b><span class="xp-sep">/</span><b>Cassandra</b><span class="xp-sep">/</span><b>Oracle</b><span class="xp-sep">/</span><b>PostgreSQL · Patroni</b><span class="xp-sep">/</span>Aurora PostgreSQL &amp; MySQL<span class="xp-sep">/</span><b>ClickHouse</b><span class="xp-sep">/</span>Redis<span class="xp-sep">/</span>Neo4j<span class="xp-sep">/</span>MS SQL Server</div>
+      <div class="xp-list"><b>MongoDB Atlas</b><span class="xp-sep">/</span><b>Cassandra</b><span class="xp-sep">/</span><b>PostgreSQL · Patroni</b><span class="xp-sep">/</span>Aurora PostgreSQL &amp; MySQL<span class="xp-sep">/</span><b>Oracle</b><span class="xp-sep">/</span><b>ClickHouse</b><span class="xp-sep">/</span>Redis<span class="xp-sep">/</span>Neo4j<span class="xp-sep">/</span>DynamoDB<span class="xp-sep">/</span>MS SQL Server</div>
     </div>
     <div class="xp-row">
       <div class="xp-cat">Cloud &amp; On-Prem<small>Infrastructure</small></div>
-      <div class="xp-list"><b>AWS (deep)</b>: EC2 · S3 · IAM · CloudWatch · SNS/SQS · DMS<span class="xp-sep">/</span><b>On-prem &amp; private cloud</b><span class="xp-sep">/</span>Nutanix HCI<span class="xp-sep">/</span>Hybrid architecture<span class="xp-sep">/</span>GCP &amp; Azure</div>
+      <div class="xp-list"><b>AWS (deep)</b>: EC2 · S3 · IAM · CloudWatch · SNS/SQS · DMS<span class="xp-sep">/</span><b>GCP (BigQuery)</b><span class="xp-sep">/</span><b>On-prem &amp; private cloud</b><span class="xp-sep">/</span>Hybrid architecture</div>
     </div>
     <div class="xp-row">
       <div class="xp-cat">Automation &amp; DevOps<small>Platform Engineering</small></div>
@@ -650,27 +549,24 @@ shop.users   find       31     3.7s   1:1      IXSCAN{email}
       <div class="xp-cat">AI-Native Operations<small>AI &amp; Emerging</small></div>
       <div class="xp-list"><b>Atlas Vector Search</b><span class="xp-sep">/</span>Pinecone · Milvus<span class="xp-sep">/</span>RAG architectures<span class="xp-sep">/</span><b>Agentic systems</b><span class="xp-sep">/</span>LLM integration<span class="xp-sep">/</span>Claude · Codex · Gemini</div>
     </div>
-    <div class="xp-row">
-      <div class="xp-cat">Engineering Leadership<small>People &amp; Platform</small></div>
-      <div class="xp-list"><b>Building teams from scratch</b><span class="xp-sep">/</span>Mentoring and promoting engineers<span class="xp-sep">/</span>24×7 on-call and runbook culture<span class="xp-sep">/</span>Cross-functional alignment<span class="xp-sep">/</span>Roadmap planning<span class="xp-sep">/</span><b>Budget and COGS ownership</b><span class="xp-sep">/</span>Regulatory and audit engagement</div>
-    </div>
   </div>
 </section>
 
-<!-- 06 JOURNEY -->
+<!-- 05 JOURNEY -->
 <section id="experience">
-  <div class="ghost-num" aria-hidden="true">06</div>
-  <div class="sec-head"><span class="sec-index">06</span><span class="sec-label">Career Journey</span><span class="sec-rule"></span></div>
+  <div class="ghost-num" aria-hidden="true">05</div>
+  <div class="sec-head"><span class="sec-index">05</span><span class="sec-label">Career Journey</span><span class="sec-rule"></span></div>
   <h2>14 years of <em>consequential</em> work</h2>
   <div class="log">
     <div class="log-item">
-      <div class="log-date">Aug 2026 to Present<span>Bengaluru, India</span></div>
+      <div class="log-date">Aug 2026 to Present<span>Bangalore, India</span></div>
       <div>
         <div class="log-co">IG Group</div>
-        <div class="log-role">Engineering Manager, Data &amp; AI</div>
+        <div class="log-role">Engineering Manager, Data Services</div>
         <ul class="log-points">
-          <li>Leading a <strong>high-performance, global data services team</strong> transforming enterprise-scale data infrastructure at a fifty-year-old FinTech operating across 18 countries</li>
-          <li>Driving <strong>modernisation, automation, and strategic cost reduction</strong> across the database estate</li>
+          <li>Leading the Data Services engineering team responsible for the database platforms that underpin IG Group's global trading infrastructure</li>
+          <li>Operating across a diverse, enterprise-grade stack: <strong>Oracle, PostgreSQL, MongoDB, NDB clusters</strong>, and cloud data warehouses on AWS and GCP (BigQuery)</li>
+          <li>Bridging deep database engineering expertise with engineering management: hiring, mentoring, and driving platform reliability at financial-services scale</li>
         </ul>
       </div>
     </div>
@@ -680,53 +576,52 @@ shop.users   find       31     3.7s   1:1      IXSCAN{email}
         <div class="log-co">Avrioc Technologies LLC</div>
         <div class="log-role">Senior Database Architect</div>
         <ul class="log-points">
-          <li>Architected database platforms across <strong>4 concurrent product lines</strong>: FinTech (UAE Central Bank regulated), Social Media, Virtual Cycling/Gaming, and Communications</li>
+          <li>Architecting database platforms across <strong>4 concurrent product lines</strong>: FinTech (UAE Central Bank regulated), Social Media (TikTok-style), Virtual Cycling/Gaming, and Communications</li>
           <li>Led <strong>full database estate recovery in 30 hours</strong> when the AWS ME-Central-1 region went completely offline during the Middle East conflict</li>
           <li>Navigated UAE Central Bank data residency regulations under emergency conditions to obtain cross-region restore approval</li>
-          <li>Migrated high-traffic social media product from <strong>AWS RDS MySQL → Aurora Provisioned → Aurora Serverless</strong> with zero downtime, enabling sub-second autoscaling for unpredictable celebrity-driven traffic spikes</li>
-          <li>Drove <strong>ClickHouse adoption from PoC to production</strong> for real-time analytics: 10× data compression, sub-millisecond queries; expanded into the FinTech payments product</li>
-          <li>Designed and operated <strong>self-managed PostgreSQL HA clusters on Patroni</strong>: three nodes per data centre across two DCs with F5 load balancing, alongside managed Aurora PostgreSQL for a cost-optimised hybrid footprint</li>
-          <li>Built and managed a multi-product database team delivering <strong>24×7 operational support</strong> across Aurora, RDS, ClickHouse, self-managed PostgreSQL, Cassandra, MongoDB, and Redis</li>
+          <li>Migrated high-traffic social media product from <strong>AWS RDS MySQL to Aurora Provisioned to Aurora Serverless</strong> with zero downtime, enabling sub-second autoscaling for unpredictable celebrity-driven traffic spikes</li>
+          <li>Drove <strong>ClickHouse adoption from PoC to production</strong> for real-time analytics: 10x data compression, sub-millisecond queries; expanded ClickHouse into the FinTech payments product</li>
+          <li>Designed and operated <strong>self-managed PostgreSQL HA clusters on Patroni</strong> across two data centres with F5 load balancing and custom primary-detection scripting</li>
+          <li>Built and managed multi-product database team delivering <strong>24x7 operational support</strong> across Aurora, RDS, ClickHouse, self-managed PostgreSQL, Cassandra, MongoDB, and Redis</li>
         </ul>
       </div>
     </div>
     <div class="log-item">
-      <div class="log-date">Jan 2022 to Feb 2025<span>Bengaluru, India</span></div>
+      <div class="log-date">Jan 2022 to Feb 2025<span>Bangalore, India</span></div>
       <div>
         <div class="log-co">Contentstack Inc.</div>
-        <div class="log-role">Senior Manager, Databases · Engineering Manager, Databases</div>
+        <div class="log-role">Senior Manager, Database Administration</div>
         <ul class="log-points">
-          <li><strong>$350K saved annually.</strong> Led an 8-month migration from a single monolithic MongoDB cluster (R5.24xlarge, 96 cores, 768GB RAM) to 65 right-sized clusters segmented by customer tier, with zero customer downtime and a 48% reduction in database infrastructure COGS</li>
-          <li>Built <strong>in-house MongoDB autoscaling pipeline</strong> using CloudWatch, SNS, SQS, and AWS CLI, with rolling node upgrades in 12 minutes with health-check validation at each step</li>
-          <li>Led <strong>MongoDB Atlas Vector Search to production</strong> for AI-driven content generation: evaluated Pinecone and Milvus, chose Atlas for retrieval performance and data co-location</li>
-          <li>Ran the <strong>Cloud Manager vs Atlas TCO analysis</strong> with MongoDB Professional Services, the multi-year infrastructure decision the company committed to</li>
-          <li>Owned database platforms serving <strong>~2 billion API calls a day</strong> across a global multi-tenant SaaS estate</li>
-          <li>Built the database team from scratch: <strong>two engineers hired as interns now lead teams of their own</strong></li>
-          <li>Ran weekly <strong>Tech Byte sessions</strong> with product engineering: schema-related production incidents dropped ~70% in one quarter</li>
+          <li><strong>$350K saved annually</strong>: led 8-month migration from a single monolithic MongoDB cluster (R5.24xlarge, 96 cores, 768GB RAM) to 65 right-sized clusters segmented by customer tier, with zero customer downtime; 48% reduction in database infrastructure COGS</li>
+          <li>Built <strong>in-house MongoDB autoscaling pipeline</strong> using CloudWatch, SNS, SQS, and AWS CLI: rolling node upgrades in 12 minutes with health-check validation at each step</li>
+          <li>Led <strong>proof-of-concept for MongoDB Atlas Vector Search</strong> for AI-driven content generation: evaluated Pinecone and Milvus; shipped to production</li>
+          <li>Ran the <strong>Cloud Manager vs Atlas TCO analysis</strong> with MongoDB Professional Services: the multi-year infrastructure decision the company committed to</li>
+          <li>Built and mentored a database team from scratch: <strong>two junior engineers hired as interns now lead teams</strong></li>
+          <li>Conducted weekly <strong>Tech Byte sessions</strong> with product engineering: schema-related production incidents dropped approximately 70% in one quarter</li>
         </ul>
       </div>
     </div>
     <div class="log-item">
-      <div class="log-date">Jul 2019 to Jan 2022<span>Singapore &amp; Bengaluru</span></div>
+      <div class="log-date">Jun 2019 to Jan 2022<span>Singapore &amp; Bangalore</span></div>
       <div>
         <div class="log-co">Visa Inc.</div>
-        <div class="log-role">Associate Manager / SME, NoSQL Databases</div>
+        <div class="log-role">Senior Database Engineer / Associate Manager</div>
         <ul class="log-points">
           <li>SME for <strong>1,000+ node Cassandra and MongoDB environments</strong> across multi-data-centre, multi-region private cloud at global financial transaction scale</li>
           <li>Built a <strong>self-serve database provisioning portal</strong>: request via UI, automated provisioning, TTL auto-decommission; eliminated the DBA bottleneck entirely</li>
-          <li>Deployed MongoDB CloudManager/OpsManager with enterprise security: SSL/TLS, KMIP, LDAP</li>
           <li>Multiple <strong>GoBeyond Awards</strong> for large-scale NoSQL platform engineering</li>
+          <li>Deployed MongoDB CloudManager/OpsManager with enterprise security: SSL/TLS, KMIP, LDAP</li>
         </ul>
       </div>
     </div>
     <div class="log-item">
-      <div class="log-date">May 2018 to Jun 2019<span>Bengaluru, India</span></div>
+      <div class="log-date">May 2018 to Jun 2019<span>Bangalore, India</span></div>
       <div>
         <div class="log-co">Accenture Services</div>
         <div class="log-role">NoSQL Databases Team Lead</div>
         <ul class="log-points">
-          <li>Led a 5-member team supporting a premier US financial services client across MS SQL, MongoDB, and Cassandra</li>
-          <li>Delivered the NoSQL transition for a UAE government entity: POCs, stakeholder trust building, transition approval secured. <strong>Core Value Champion Award</strong></li>
+          <li>Led 5-member team supporting a premier US financial services client across MS SQL, MongoDB, and Cassandra</li>
+          <li>Delivered NoSQL transition for a UAE government entity: POCs, stakeholder trust building, transition approval secured. <strong>Core Value Champion Award</strong></li>
         </ul>
       </div>
     </div>
@@ -736,18 +631,18 @@ shop.users   find       31     3.7s   1:1      IXSCAN{email}
         <div class="log-co">Emaratech</div>
         <div class="log-role">Database Administrator</div>
         <ul class="log-points">
-          <li>Mission-critical government databases across Oracle, MSSQL, and Cassandra, with 24×7 support under stringent SLAs</li>
+          <li>Mission-critical government databases across Oracle, MSSQL, and Cassandra: 24x7 support under stringent SLAs</li>
           <li><strong>GEM Award</strong> for a novel Oracle GoldenGate monitoring mechanism over DataDiode in classified government networks</li>
         </ul>
       </div>
     </div>
     <div class="log-item">
-      <div class="log-date">Aug 2012 to Nov 2016<span>Bengaluru, India</span></div>
+      <div class="log-date">Aug 2012 to Nov 2016<span>Bangalore, India</span></div>
       <div>
         <div class="log-co">Societe Generale</div>
         <div class="log-role">Database Administrator</div>
         <ul class="log-points">
-          <li>Business-critical production databases across Oracle, Cassandra, SQL Server, and Sybase, with 24×7 global banking support</li>
+          <li>Business-critical production databases across Oracle, Cassandra, SQL Server, and Sybase: 24x7 global banking support</li>
           <li>Data Guard and SQL Server Mirroring for DR; Oracle GoldenGate for cross-platform replication</li>
         </ul>
       </div>
@@ -755,77 +650,60 @@ shop.users   find       31     3.7s   1:1      IXSCAN{email}
   </div>
 </section>
 
-<!-- 07 RECOGNITION -->
+<!-- 06 RECOGNITION -->
 <section id="recognition">
-  <div class="ghost-num" aria-hidden="true">07</div>
-  <div class="sec-head"><span class="sec-index">07</span><span class="sec-label">Recognition</span><span class="sec-rule"></span></div>
+  <div class="ghost-num" aria-hidden="true">06</div>
+  <div class="sec-head"><span class="sec-index">06</span><span class="sec-label">Recognition</span><span class="sec-rule"></span></div>
   <h2>Work that <em>gets noticed</em></h2>
   <div class="forty-five">
     <div class="ff-num">45</div>
     <div class="ff-body">
       <div class="ff-label">MongoDB Community Creators Worldwide</div>
-      <p>The MongoDB Community Creator program selects fewer than 50 engineers globally each year. <strong>I am one of them, among the very few from India and the UAE.</strong> There was a MongoDB user group in Dubai and nothing in Abu Dhabi, so I was asked to start one. I founded it and ran its first session as its founding leader. I now co-lead Namma MUG in Bengaluru, speak at community and industry events, and publish regularly on database architecture, performance, and AI-native data systems. Community building is not something I do for recognition. It is how I stay sharp.</p>
+      <p>The MongoDB Community Creator program selects fewer than 50 engineers globally each year. <strong>I am one of them, among the very few from India and the UAE.</strong> I founded the MongoDB Abu Dhabi User Group where none existed, speak at industry events, and publish regularly on database architecture, performance, and AI-native data systems. Community building is not something I do for recognition: it is how I stay sharp.</p>
     </div>
   </div>
   <div class="awards">
-    <div class="award-row"><span class="award-name">MongoDB Community Creator</span><span class="award-org">MongoDB Inc · 1 of 45 globally, Champion Finalist</span><span class="award-year">2024</span></div>
-    <div class="award-row"><span class="award-name">Founding Leader, MongoDB Abu Dhabi User Group</span><span class="award-org">Started the group where none existed and ran its first session</span><span class="award-year">2025</span></div>
-    <div class="award-row"><span class="award-name">Co-Leader, Namma MUG Bengaluru</span><span class="award-org">Namma MUG (MongoDB User Group), Bengaluru</span><span class="award-year">2026</span></div>
-    <div class="award-row"><span class="award-name">Thank You Award</span><span class="award-org">Contentstack · 48% COGS reduction, $350K annually</span><span class="award-year">2023</span></div>
-    <div class="award-row"><span class="award-name">GoBeyond Award × Multiple</span><span class="award-org">Visa · large-scale NoSQL platform engineering</span><span class="award-year">2020-21</span></div>
-    <div class="award-row"><span class="award-name">Core Value Champion</span><span class="award-org">Accenture · US financial services client</span><span class="award-year">2019</span></div>
-    <div class="award-row"><span class="award-name">GEM Award</span><span class="award-org">Emaratech · GoldenGate over DataDiode innovation</span><span class="award-year">2018</span></div>
-    <div class="award-row"><span class="award-name">Top Database Voice</span><span class="award-org">LinkedIn · community designation</span><span class="award-year">Ongoing</span></div>
+    <div class="award-row"><span class="award-name">MongoDB Community Creator</span><span class="award-org">MongoDB Inc, 1 of 45 globally, Champion Finalist</span><span class="award-year">2024</span></div>
+    <div class="award-row"><span class="award-name">Thank You Award</span><span class="award-org">Contentstack, 48% COGS reduction, $350K annually</span><span class="award-year">2023</span></div>
+    <div class="award-row"><span class="award-name">GoBeyond Award, multiple</span><span class="award-org">Visa, large-scale NoSQL platform engineering</span><span class="award-year">2020-21</span></div>
+    <div class="award-row"><span class="award-name">Core Value Champion</span><span class="award-org">Accenture, US financial services client</span><span class="award-year">2019</span></div>
+    <div class="award-row"><span class="award-name">GEM Award</span><span class="award-org">Emaratech, GoldenGate over DataDiode innovation</span><span class="award-year">2018</span></div>
+    <div class="award-row"><span class="award-name">Top Database Voice</span><span class="award-org">LinkedIn, community designation</span><span class="award-year">Ongoing</span></div>
   </div>
 </section>
 
-<!-- 08 SPEAKING & WRITING -->
+<!-- 07 SPEAKING -->
 <section id="community">
-  <div class="ghost-num" aria-hidden="true">08</div>
-  <div class="sec-head"><span class="sec-index">08</span><span class="sec-label">Speaking &amp; Writing</span><span class="sec-rule"></span></div>
+  <div class="ghost-num" aria-hidden="true">07</div>
+  <div class="sec-head"><span class="sec-index">07</span><span class="sec-label">Speaking &amp; Writing</span><span class="sec-rule"></span></div>
   <h2>Building the <em>community</em><br>around databases</h2>
-
-  <div class="sub-head">Talks &amp; <em>community</em></div>
-  <p class="sub-note">I co-lead Namma MUG, the MongoDB User Group in Bengaluru, and founded the MongoDB Abu Dhabi User Group before that. I speak at community and industry events on MongoDB architecture, query planning, and AI-native database operations.</p>
   <div class="talks">
-    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7501106408625459200/" target="_blank" rel="noopener"><span class="talk-type">Talk · Aug 2026</span><span class="talk-title">Your AI is describing a MongoDB that no longer exists · Dubai MongoDB User Group, hosted at Coders HQ</span><span class="talk-arrow">View →</span></a>
-    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7272581129554042881/" target="_blank" rel="noopener"><span class="talk-type">Panelist</span><span class="talk-title">MongoDB Community Panel · distributed systems and the future of database engineering</span><span class="talk-arrow">View →</span></a>
-    <a class="talk-row" href="https://www.linkedin.com/company/mug-blr/" target="_blank" rel="noopener"><span class="talk-type">Co-Leader</span><span class="talk-title">Namma MUG (MongoDB User Group), Bengaluru · the MongoDB community in Bengaluru</span><span class="talk-arrow">View →</span></a>
-    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7246904178466324481/" target="_blank" rel="noopener"><span class="talk-type">Founder</span><span class="talk-title">MongoDB Abu Dhabi User Group · started the group where none existed and ran its first session</span><span class="talk-arrow">View →</span></a>
-    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7440556582075232256/" target="_blank" rel="noopener"><span class="talk-type">Recognition</span><span class="talk-title">MongoDB Community Creator 2024 · the recognition and what comes next</span><span class="talk-arrow">View →</span></a>
-  </div>
-
-  <div class="sub-head">Tales from <em>Production</em></div>
-  <p class="sub-note">Short write-ups of real database incidents from production. Three to five minutes each. No hero stories, no vendor pitches, just what actually broke and how we read our way out of it. Published on dev.to.</p>
-  <div class="talks">
-    <a class="talk-row" href="https://dev.to/saqibameen86/mtools-does-not-parse-mongodb-44-json-logs-so-i-built-mdbkit-5a29" target="_blank" rel="noopener"><span class="talk-type">Open Source</span><span class="talk-title">mtools does not parse MongoDB 4.4+ JSON logs. So I built mdbkit.</span><span class="talk-arrow">Read →</span></a>
-    <a class="talk-row" href="https://dev.to/saqibameen86/in-cassandra-a-delete-is-a-write-and-reads-pay-for-it-5mb" target="_blank" rel="noopener"><span class="talk-type">Cassandra</span><span class="talk-title">In Cassandra, a delete is a write (and reads pay for it)</span><span class="talk-arrow">Read →</span></a>
-    <a class="talk-row" href="https://dev.to/saqibameen86/how-to-delete-2tb-from-a-live-mongodb-cluster-without-anyone-noticing-1pe2" target="_blank" rel="noopener"><span class="talk-type">MongoDB</span><span class="talk-title">How to delete 2TB from a live MongoDB cluster without anyone noticing</span><span class="talk-arrow">Read →</span></a>
-    <a class="talk-row" href="https://dev.to/saqibameen86/i-take-down-a-healthy-primary-on-purpose-you-should-too-bm7" target="_blank" rel="noopener"><span class="talk-type">High Availability</span><span class="talk-title">I take down a healthy primary on purpose. You should too.</span><span class="talk-arrow">Read →</span></a>
-    <a class="talk-row" href="https://dev.to/saqibameen86/the-write-was-acknowledged-means-less-than-you-think-4nm8" target="_blank" rel="noopener"><span class="talk-type">Reliability</span><span class="talk-title">"The write was acknowledged" means less than you think</span><span class="talk-arrow">Read →</span></a>
-    <a class="talk-row" href="https://dev.to/saqibameen86/cannot-index-parallel-arrays-the-mongodb-error-that-improves-your-schema-4pp" target="_blank" rel="noopener"><span class="talk-type">Data Modelling</span><span class="talk-title">cannot index parallel arrays, the MongoDB error that improves your schema</span><span class="talk-arrow">Read →</span></a>
-    <a class="talk-row" href="https://dev.to/saqibameen86/the-explain-plan-i-read-before-the-ceo-called-back-1kla" target="_blank" rel="noopener"><span class="talk-type">Performance</span><span class="talk-title">The explain plan I read before the CEO called back</span><span class="talk-arrow">Read →</span></a>
-    <a class="talk-row" href="https://dev.to/saqibameen86" target="_blank" rel="noopener"><span class="talk-type">All Posts</span><span class="talk-title">The full series on dev.to · new incidents published regularly</span><span class="talk-arrow">dev.to →</span></a>
+    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7272581129554042881/" target="_blank" rel="noopener"><span class="talk-type">Panelist</span><span class="talk-title">MongoDB Community Panel: distributed systems and the future of database engineering</span><span class="talk-arrow">View</span></a>
+    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7388086847618539521/" target="_blank" rel="noopener"><span class="talk-type">Conference</span><span class="talk-title">Dubai MUG, Aug 2026: "Your AI is describing a MongoDB that no longer exists!"</span><span class="talk-arrow">View</span></a>
+    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7246904178466324481/" target="_blank" rel="noopener"><span class="talk-type">Community</span><span class="talk-title">Founded the MongoDB Abu Dhabi User Group and ran its first session</span><span class="talk-arrow">View</span></a>
+    <a class="talk-row" href="https://www.linkedin.com/feed/update/urn:li:activity:7440556582075232256/" target="_blank" rel="noopener"><span class="talk-type">Recognition</span><span class="talk-title">MongoDB Community Creator 2024: the recognition and what comes next</span><span class="talk-arrow">View</span></a>
+    <a class="talk-row" href="https://dev.to/saqibameen" target="_blank" rel="noopener"><span class="talk-type">Writing</span><span class="talk-title">Tales from Production on dev.to: database war stories, lessons, and architecture deep-dives</span><span class="talk-arrow">Read</span></a>
+    <a class="talk-row" href="https://www.linkedin.com/in/saqibameen" target="_blank" rel="noopener"><span class="talk-type">Connect</span><span class="talk-title">Industry expert panels: database architecture and cloud migration strategy</span><span class="talk-arrow">LinkedIn</span></a>
   </div>
 </section>
 
-<!-- 09 CONTACT -->
+<!-- 08 CONTACT -->
 <section id="contact">
-  <div class="ghost-num" aria-hidden="true">09</div>
-  <div class="sec-head"><span class="sec-index">09</span><span class="sec-label">Get In Touch</span><span class="sec-rule"></span></div>
-  <div class="contact-big">Databases, community,<br><em>or a good problem</em></div>
+  <div class="ghost-num" aria-hidden="true">08</div>
+  <div class="sec-head"><span class="sec-index">08</span><span class="sec-label">Get In Touch</span><span class="sec-rule"></span></div>
+  <div class="contact-big">Let's build<br><em>something</em> together</div>
   <a class="contact-mail" href="mailto:saqib.ameen86@gmail.com" onclick="gtag('event','contact',{'event_label':'Email'})">saqib.ameen86@gmail.com</a>
   <div class="contact-actions">
     <a href="https://calendly.com/saqib-ameen86/30min" target="_blank" rel="noopener" class="btn-primary" onclick="gtag('event','calendly_click',{'event_label':'Book Box'})">Book a 30-Min Call</a>
     <a href="https://www.linkedin.com/in/saqibameen" target="_blank" rel="noopener" class="btn-outline" onclick="gtag('event','contact',{'event_label':'LinkedIn'})">LinkedIn</a>
-    <a href="https://github.com/saqibameen86" target="_blank" rel="noopener" class="btn-outline" onclick="gtag('event','contact',{'event_label':'GitHub'})">GitHub</a>
+    <a href="https://drive.google.com/file/d/16cGZIILKDws0Lm30WkVN6rVaKi7t16fk/view?usp=sharing" target="_blank" rel="noopener" class="btn-outline" onclick="gtag('event','resume_dl',{'event_label':'Resume Contact'})">Download Resume</a>
   </div>
-  <div class="contact-note">Happy to talk about MongoDB and Cassandra at scale, user groups and speaking, or anything mdbkit. Bug reports and real-world log lines that parse wrongly are the most useful thing you can send me.<br>Bengaluru, India (IST) &nbsp;·&nbsp; <a href="https://drive.google.com/file/d/16cGZIILKDws0Lm30WkVN6rVaKi7t16fk/view?usp=sharing" target="_blank" rel="noopener" onclick="gtag('event','resume_dl',{'event_label':'Resume Contact'})">CV</a> &nbsp;·&nbsp; <em>psst, try the terminal, bottom-left</em></div>
+  <div class="contact-note">Bangalore, India (IST) · Available for consulting, advisory, and speaking engagements &nbsp;·&nbsp; <em>psst: try the terminal, bottom-left</em></div>
 </section>
 
 <footer>
   <div class="footer-name">Saqib Ameen Subhan</div>
-  <div class="footer-note">Database Engineering Leader · MongoDB Community Creator · Creator of mdbkit · © 2026</div>
+  <div class="footer-note">Engineering Manager, Data Services · IG Group · MongoDB Community Creator · © 2026</div>
 </footer>
 
 <script>
@@ -936,18 +814,16 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')termShut();});
 function tPrint(html){const d=document.createElement('div');d.className='t-line';d.innerHTML=html;termBody.appendChild(d);termBody.scrollTop=termBody.scrollHeight;}
 
 const commands={
-  help:()=>tPrint('available commands:<br>&nbsp;&nbsp;<span class="t-accent">whoami</span> : who is this guy<br>&nbsp;&nbsp;<span class="t-accent">impact</span> : the numbers<br>&nbsp;&nbsp;<span class="t-accent">mdbkit</span> : the open-source toolkit<br>&nbsp;&nbsp;<span class="t-accent">writing</span> : tales from production<br>&nbsp;&nbsp;<span class="t-accent">skills</span> : the stack<br>&nbsp;&nbsp;<span class="t-accent">awards</span> : recognition<br>&nbsp;&nbsp;<span class="t-accent">contact</span> : reach out<br>&nbsp;&nbsp;<span class="t-accent">theme</span> : flip dark/light<br>&nbsp;&nbsp;<span class="t-accent">clear</span> : clean slate'),
-  whoami:()=>tPrint('Saqib Ameen Subhan, Database Engineering Leader.<br>14 years · 7 companies · 3 countries · 1 of 45 MongoDB Community Creators globally.<br>Currently: Engineering Manager, Data &amp; AI at IG Group, Bengaluru.'),
-  impact:()=>tPrint('&gt; 48% infra cost reduction, $350K/yr saved (Contentstack)<br>&gt; 30hr full regional disaster recovery (AWS ME-Central-1)<br>&gt; 12min automated cluster scaling, zero app impact<br>&gt; 1,000+ node Cassandra &amp; MongoDB estate (Visa)<br>&gt; 65 clusters migrated from 1 monolith, zero downtime'),
-  mdbkit:()=>tPrint('mdbkit : offline toolkit for MongoDB 4.4 to 8.0 structured logs.<br>slow-query analysis · deterministic index advice · incident triage · FTDC decoding<br>no network code, zero runtime dependencies, strictly read-only.<br><span class="t-accent">pip install mdbkit</span><br>github → <a href="https://github.com/saqibameen86/mdbkit" target="_blank" rel="noopener">/saqibameen86/mdbkit</a> · pypi → <a href="https://pypi.org/project/mdbkit/" target="_blank" rel="noopener">mdbkit</a>'),
-  writing:()=>tPrint('Tales from Production : real database incidents, 3 to 5 minutes each.<br>no hero stories, no vendor pitches, no engagement bait.<br>read → <a href="https://dev.to/saqibameen86" target="_blank" rel="noopener">dev.to/saqibameen86</a>'),
-  skills:()=>tPrint('MongoDB · Cassandra · Oracle · PostgreSQL/Patroni · ClickHouse · Aurora · Redis · Neo4j · Kafka · Debezium · Python/boto3 · Terraform · Vector Search · AI Agents'),
-  awards:()=>tPrint('MongoDB Community Creator 2024 (1 of 45) · Co-Leader, Namma MUG Bengaluru · Founder, MongoDB Abu Dhabi User Group · Thank You Award (Contentstack) · GoBeyond ×N (Visa) · GEM Award (Emaratech) · Core Value Champion (Accenture) · LinkedIn Top Database Voice'),
-  contact:()=>tPrint('email → <a href="mailto:saqib.ameen86@gmail.com">saqib.ameen86@gmail.com</a><br>linkedin → <a href="https://www.linkedin.com/in/saqibameen" target="_blank" rel="noopener">/in/saqibameen</a><br>github → <a href="https://github.com/saqibameen86" target="_blank" rel="noopener">/saqibameen86</a><br>book 30 min → <a href="https://calendly.com/saqib-ameen86/30min" target="_blank" rel="noopener">calendly</a>'),
-  theme:()=>{setTheme(currentTheme==='dark'?'light':'dark');tPrint('theme → '+currentTheme);},
+  help:()=>tPrint('available commands:<br>&nbsp;&nbsp;<span class="t-accent">whoami</span> &mdash; who is this guy<br>&nbsp;&nbsp;<span class="t-accent">impact</span> &mdash; the numbers<br>&nbsp;&nbsp;<span class="t-accent">skills</span> &mdash; the stack<br>&nbsp;&nbsp;<span class="t-accent">awards</span> &mdash; recognition<br>&nbsp;&nbsp;<span class="t-accent">contact</span> &mdash; reach out<br>&nbsp;&nbsp;<span class="t-accent">theme</span> &mdash; flip dark/light<br>&nbsp;&nbsp;<span class="t-accent">clear</span> &mdash; clean slate'),
+  whoami:()=>tPrint('Saqib Ameen Subhan &mdash; Engineering Manager, Data Services at IG Group.<br>14 years &middot; 7 companies &middot; 3 countries &middot; 1 of 45 MongoDB Community Creators globally.<br>Currently: Bangalore, India. Building data platforms and AI agents.'),
+  impact:()=>tPrint('&gt; 48% infra cost reduction &mdash; $350K/yr saved (Contentstack)<br>&gt; 30hr full regional disaster recovery (AWS ME-Central-1)<br>&gt; 12min automated cluster scaling, zero app impact<br>&gt; 1,000+ node Cassandra &amp; MongoDB estate (Visa)<br>&gt; 65 clusters migrated from 1 monolith, zero downtime'),
+  skills:()=>tPrint('MongoDB &middot; Cassandra &middot; PostgreSQL/Patroni &middot; Oracle &middot; ClickHouse &middot; Aurora &middot; Redis &middot; Neo4j &middot; DynamoDB &middot; Kafka &middot; Debezium &middot; Python/boto3 &middot; Terraform &middot; Vector Search &middot; AI Agents'),
+  awards:()=>tPrint('MongoDB Community Creator 2024 (1 of 45) &middot; Thank You Award (Contentstack) &middot; GoBeyond xN (Visa) &middot; GEM Award (Emaratech) &middot; Core Value Champion (Accenture) &middot; LinkedIn Top Database Voice'),
+  contact:()=>tPrint('email &rarr; <a href="mailto:saqib.ameen86@gmail.com">saqib.ameen86@gmail.com</a><br>linkedin &rarr; <a href="https://www.linkedin.com/in/saqibameen" target="_blank" rel="noopener">/in/saqibameen</a><br>book 30 min &rarr; <a href="https://calendly.com/saqib-ameen86/30min" target="_blank" rel="noopener">calendly</a>'),
+  theme:()=>{setTheme(currentTheme==='dark'?'light':'dark');tPrint('theme &rarr; '+currentTheme);},
   clear:()=>{termBody.innerHTML='';},
-  sudo:()=>tPrint('nice try. permission denied. this database has <span class="t-accent">role-based access control</span>.'),
-  ls:()=>tPrint('impact/&nbsp;&nbsp;mdbkit/&nbsp;&nbsp;agents/&nbsp;&nbsp;journey/&nbsp;&nbsp;writing/&nbsp;&nbsp;contact.txt'),
+  sudo:()=>tPrint('nice try. permission denied &mdash; this database has <span class="t-accent">role-based access control</span>.'),
+  ls:()=>tPrint('impact/&nbsp;&nbsp;agents/&nbsp;&nbsp;journey/&nbsp;&nbsp;awards/&nbsp;&nbsp;contact.txt'),
   exit:()=>termShut()
 };
 
@@ -958,7 +834,7 @@ termInput.addEventListener('keydown',e=>{
   tPrint('<span class="t-cmd"><span class="t-accent">saqib@db:~$</span> '+raw.replace(/</g,'&lt;')+'</span>');
   const cmd=raw.toLowerCase().split(' ')[0];
   if(commands[cmd])commands[cmd]();
-  else tPrint('command not found: '+raw.replace(/</g,'&lt;')+' , try <span class="t-accent">help</span>');
+  else tPrint('command not found: '+raw.replace(/</g,'&lt;')+' &mdash; try <span class="t-accent">help</span>');
 });
 </script>
 </body>
